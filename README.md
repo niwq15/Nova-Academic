@@ -97,7 +97,7 @@ Put your CV, photo or figures in `content/files/` and refer to them as `files/cv
 ## How it compares
 
 | Template | Papers come from | Built with | A good fit if you… |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | **Nova-Academic** | BibTeX | React / Vite | are just starting out and want a site that looks finished today |
 | [al-folio](https://github.com/alshedivat/al-folio) | BibTeX | Jekyll | want a blog, Jupyter notebooks and every feature |
 | [academicpages](https://github.com/academicpages/academicpages.github.io) | Markdown (can be generated from TSV) | Jekyll | want the most widely used option with a large community |
