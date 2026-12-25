@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova-Academic demos</title>
+    <meta name="description" content="One example researcher at three stages, built with Nova-Academic: year-2 PhD student, job-market candidate and new PI." />
+    <meta property="og:title" content="Nova-Academic demos" />
+    <meta property="og:description" content="An academic homepage that looks complete with three papers. Pick your stage." />
+    <meta property="og:image" content="screenshots/all.png" />
+    <style>
+      :root { color-scheme: light dark; --ink: #202933; --muted: #647180; --border: #dce5ee; --bg: #fbfcfd; --card: #fff; --blue: #245a96; }
+      @media (prefers-color-scheme: dark) { :root { --ink: #e6edf6; --muted: #aebacc; --border: #26374c; --bg: #07111d; --card: #101b2b; --blue: #8cbfff; } }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      main { width: min(1260px, calc(100vw - 32px)); margin: 0 auto; padding: 48px 0 64px; }
+      h1 { margin: 0; font-size: 2rem; }
+      .lead { margin: 8px 0 28px; color: var(--muted); font-size: 1.08rem; }
+      .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+      a.card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: inherit; text-decoration: none; transition: transform 150ms ease, box-shadow 150ms ease; }
+      a.card:hover { transform: translateY(-3px); box-shadow: 0 16px 32px rgba(32, 41, 51, 0.12); }
+      .card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-bottom: 1px solid var(--border); }
+      .card div { padding: 14px 16px 16px; }
+      .card strong { display: block; font-size: 1.05rem; }
+      .card code { color: var(--blue); font-size: 0.85rem; }
+      .card p { margin: 6px 0 0; color: var(--muted); font-size: 0.92rem; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+      .actions a { border: 1px solid var(--blue); border-radius: 8px; color: var(--blue); font-weight: 600; padding: 9px 16px; text-decoration: none; }
+      .actions a:first-child { background: var(--blue); color: var(--bg); }
+      @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+      @media (prefers-reduced-motion: reduce) { a.card { transition: none; } a.card:hover { transform: none; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Nova-Academic demos</h1>
+      <p class="lead">One researcher, three stages. Each site below comes from a single <code>site.yaml</code> and a Google Scholar <code>.bib</code> export; only the <code>preset</code> line differs.</p>
+      <div class="grid">
+        <a class="card" href="phd-student/">
+          <img src="screenshots/phd-student.png" alt="Screenshot of the year-2 PhD student demo" width="1440" height="900" />
+          <div>
+            <strong>Year-2 PhD</strong>
+            <code>preset: phd-student</code>
+            <p>Year 2 of the PhD: one workshop paper, one ongoing project, one review.</p>
+          </div>
+        </a>
+        <a class="card" href="job-market/">
+          <img src="screenshots/job-market.png" alt="Screenshot of the job-market demo" width="1440" height="900" />
+          <div>
+            <strong>Year-5 PhD on the job market</strong>
+            <code>preset: job-market</code>
+            <p>Year 5: five papers, three selected, CV, research statement, a blog post and two referees.</p>
+          </div>
+        </a>
+        <a class="card" href="new-pi/">
+          <img src="screenshots/new-pi.png" alt="Screenshot of the new PI demo" width="1440" height="900" />
+          <div>
+            <strong>New assistant professor</strong>
+            <code>preset: new-pi</code>
+            <p>First years as a PI: ten papers, two students, a recruiting notice and one grant.</p>
+          </div>
+        </a>
+      </div>
+      <div class="actions">
+        <a href="https://github.com/new?template_name=Nova-Academic&amp;template_owner=niwq15">Use this template</a>
+        <a href="https://github.com/niwq15/Nova-Academic">View on GitHub</a>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+# Demo: the example researcher in year 5 of the PhD, on the job market.
+# The same researcher appears in all three demos, at three stages.
+preset: job-market
+language: en
+name: Researcher
+role: PhD candidate, Example University
+email: researcher@example.edu
+location: Example City
+bio: >-
+  I work on learning-based decision-making for energy systems: schedules and
+  controllers that stay safe and reliable when forecasts are wrong.
+links: { scholar: "https://scholar.google.com/", github: "https://github.com/", linkedin: "https://www.linkedin.com/" }
+status: I am on the 2024–25 academic job market, looking for tenure-track and postdoctoral positions.
+cv: files/cv.pdf
+research_statement: files/research-statement.pdf
+research_plan: >-
+  Over the next five years I want to make learned controllers trustworthy
+  enough to run real power grids. My group will build forecasts that stay
+  calibrated when markets shift, control methods with safety guarantees, and
+  open benchmarks that let the community test both on realistic grids.
+ongoing:
+  - Calibrated forecasts that survive a shift in market rules.
+  - Safe exploration for battery controllers.
+talks:
+  - { title: "Learning to schedule when forecasts are wrong", venue: Example University AI Seminar, date: 2024.10 }
+  - { title: "Safe RL for microgrids", venue: Example Energy Systems Workshop, date: 2024.05 }
+  - { title: "Calibration for storage", venue: Example Lab Group Meeting, date: 2023.11 }
+teaching:
+  - { title: Machine Learning for Energy Systems, role: Head teaching assistant, place: Example University, period: Spring 2024 }
+  - { title: Introduction to Optimisation, role: Teaching assistant, place: Example University, period: Autumn 2022 }
+referees:
+  - { name: Referee A, title: "Example University (PhD advisor)" }
+  - { name: Referee B, title: "Example Research Institute (collaborator)" }
+education:
+  - { degree: PhD in Computer Science, place: Example University, period: 2020 – 2025 (expected) }
+  - { degree: BSc in Mathematics, place: Example College, period: 2016 – 2020 }
+awards:
+  - Example Doctoral Fellowship, 2023
+service: [Reviewer for NeurIPS 2023 and 2024, Reviewer for ICML 2024]
+papers:
+  - title: Safe Reinforcement Learning for Microgrid Control
+    selected: true
+    highlight: true
+    note: Oral
+    image: files/microgrid.svg
+    summary: A reinforcement-learning controller for microgrids that never violates voltage limits while it learns, tested on three real distribution networks.
+    tags: [reinforcement learning, safety, microgrids]
+    code: https://github.com/example/safe-microgrid-rl
+    stars: 128
+    slides: https://example.com/safe-rl-slides.pdf
+    video: https://example.com/safe-rl-talk
+  - title: Calibrated Forecasts for Grid-Scale Storage
+    selected: true
+    highlight: true
+    image: files/calibration.svg
+    summary: Price forecasts whose stated confidence matches how often they are right, which lets a storage operator trade risk for profit knowingly.
+    tags: [forecasting, calibration]
+    code: https://github.com/example/calibrated-storage
+    stars: 64
+    slides: https://example.com/calibration-slides.pdf
+  - title: A Short Survey of Learning-Augmented Online Scheduling
+    selected: true
+show: { news: true, talks: true, teaching: true, metrics: false }

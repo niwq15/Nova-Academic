@@ -1,0 +1,29 @@
+# Demo: the example researcher in year 2 of the PhD.
+# The same researcher appears in all three demos, at three stages.
+preset: phd-student
+language: en
+name: Researcher
+role: Second-year PhD student, Example University
+email: researcher@example.edu
+bio: >-
+  I study how to make good decisions under uncertainty, with a focus on
+  learning-based methods for scheduling problems in energy systems.
+links: { scholar: "https://scholar.google.com/", github: "https://github.com/" }
+ongoing:
+  - Learning-based methods for energy scheduling under forecast uncertainty.
+news:
+  - { date: "2021.10", text: "First workshop paper accepted. Thanks to my co-authors!" }
+education:
+  - { degree: PhD in Computer Science, place: Example University, period: 2020 – now }
+  - { degree: BSc in Mathematics, place: Example College, period: 2016 – 2020 }
+service: [Reviewer for the Example Workshop on Machine Learning for Energy Systems 2022]
+papers:
+  - title: Robust Battery Scheduling with Learned Price Forecasts
+    highlight: true
+    image: files/battery-schedule.svg
+    summary: A battery scheduler that stays profitable when the price forecast is wrong, by planning against a learned range of prices instead of a single guess.
+    tags: [scheduling, uncertainty, energy storage]
+    code: https://github.com/example/robust-battery-scheduling
+    stars: 12
+    slides: https://example.com/slides.pdf
+show: { news: true, talks: true, teaching: true, metrics: false }

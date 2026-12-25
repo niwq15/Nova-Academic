@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Reliability diagram: calibrated versus uncalibrated forecasts">
+  <rect width="1200" height="750" fill="#f5f9fd"/>
+  <rect x="60" y="60" width="1080" height="630" rx="28" fill="#ffffff" stroke="#dce5ee" stroke-width="4"/>
+  <path d="M150 600H1060M150 600V150" stroke="#b8c7d6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M150 600L1060 150" stroke="#b8c7d6" stroke-width="5" stroke-dasharray="18 14"/>
+  <polyline points="241,586 378,537 514,478 650,420 787,352 924,285 1014,240" fill="none" stroke="#b66f36" stroke-width="8" stroke-linejoin="round"/>
+  <polyline points="241,560 378,492 514,416 650,357 787,280 924,222 1014,177" fill="none" stroke="#245a96" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="241" cy="560" r="16" fill="#ffffff" stroke="#245a96" stroke-width="7"/>
+  <circle cx="378" cy="492" r="16" fill="#ffffff" stroke="#245a96" stroke-width="7"/>
+  <circle cx="514" cy="416" r="16" fill="#ffffff" stroke="#245a96" stroke-width="7"/>
+  <circle cx="650" cy="357" r="16" fill="#ffffff" stroke="#245a96" stroke-width="7"/>
+  <circle cx="787" cy="280" r="16" fill="#ffffff" stroke="#245a96" stroke-width="7"/>
+  <circle cx="924" cy="222" r="16" fill="#ffffff" stroke="#245a96" stroke-width="7"/>
+  <circle cx="1014" cy="177" r="16" fill="#ffffff" stroke="#245a96" stroke-width="7"/>
+
+</svg>

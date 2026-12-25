@@ -1,0 +1,136 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Nova-Academic · content/site.yaml
+#  Everything about you lives in this file and in content/*.bib.
+#  Edit it on GitHub (pencil icon), click "Commit changes", and the site
+#  rebuilds itself in about a minute. Lines starting with # are notes for you.
+#
+#  Three rules that prevent most mistakes:
+#   1. Indent with spaces, never tabs, exactly like the example lines.
+#   2. If a value contains ": " or starts with a symbol, wrap it in "quotes".
+#   3. Empty is fine: "" for text, [] for lists. Empty sections are hidden.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Which stage are you at? This decides what visitors see first.
+#   phd-student : research direction and ongoing projects first, then papers.
+#   job-market  : status, CV and research-statement buttons, 3 selected papers.
+#   new-pi      : recruiting notice and research topics, then your group.
+preset: phd-student
+
+# Interface language. Only "en" is available for now.
+language: en
+
+# ── About you ────────────────────────────────────────────────────────────────
+name: Researcher
+role: PhD student, Example University
+email: researcher@example.edu
+location: ""            
+# A square photo works best. Upload it to content/files/ and write
+# files/your-photo.jpg here. Leave "" to show your initials instead.
+avatar: ""
+bio: >-
+  I am a second-year PhD student at Example University. I study applied mathematics, with a focus on learning-based methods
+  for scheduling problems in logistics.
+
+# Paste full links; leave "" to hide an icon.
+# Also available: orcid, website, x, bluesky, mastodon, semanticscholar, dblp.
+links: { scholar: "", github: "https://github.com/", linkedin: "" }
+
+# Your name is bolded in author lists automatically. Add other spellings
+# Google Scholar uses for you, e.g. ["R. Name", "Researcher Name"].
+highlight_names: []
+
+# ── Ongoing work ─────────────────────────────────────────────────────────────
+# One sentence each. Do not name the target venue: it can break double-blind
+# review. Optional link: - { text: "...", link: "https://..." }
+ongoing:
+  - Learning-based methods for scheduling.
+
+# ── News (newest first) ──────────────────────────────────────────────────────
+news:
+  - { date: "2026.10", text: "Our paper on robust scheduling was accepted to the Example Workshop." }
+  - { date: "2026.06", text: "Gave a lab talk on scheduling." }
+
+# ── Education and experience ─────────────────────────────────────────────────
+education:
+  - { degree: PhD in Computer Science, place: Example University, period: 2025 – now }
+  - { degree: BSc in Mathematics, place: Example College, period: 2021 – 2025 }
+experience: []
+#  - { title: Research Intern, place: Example Lab, period: Summer 2026 }
+
+# ── Teaching, talks, awards, service ─────────────────────────────────────────
+# One or two items each? They are merged into one "Service & Recognition" box.
+teaching: []
+#  - { title: Introduction to Mathematics, role: Teaching assistant, place: Example University, period: Spring 2026 }
+talks: []
+#  - { title: "Scheduling under uncertainty", venue: Example Lab Seminar, date: 2026.06, link: "" }
+awards: []
+#  - Best Poster Award, Example Workshop 2026
+service: [Reviewer for ICML 2026, Reviewer for NeurIPS 2026]
+
+# ── Job market (used by preset: job-market) ──────────────────────────────────
+# Leave any of these empty and its button or section does not appear.
+status: ""              # e.g. I am on the 2026–27 academic job market.
+cv: ""                  # files/cv.pdf (upload to content/files/) or a full link
+research_statement: ""  # files/research-statement.pdf or a full link
+research_plan: ""       # one paragraph on the next five years
+# Names only. Letters are confidential, so the page says "Available on request".
+referees: []
+#  - { name: Referee A, title: "Example University (PhD advisor)" }
+
+# ── New PI (used by preset: new-pi) ──────────────────────────────────────────
+recruiting: ""          # e.g. I am recruiting PhD students for Fall 2027.
+topics: []
+#  - { title: Robust scheduling, summary: One sentence about this direction. }
+group: []
+#  - { name: Student A, role: PhD student (2026–), link: "" }
+funding: []
+#  - { title: Example Early Career Grant, funder: Example Science Foundation, period: 2026 – 2029 }
+
+# ── Papers ───────────────────────────────────────────────────────────────────
+# Your papers come from the .bib file(s) in content/ (export from Google
+# Scholar: select all → Export → BibTeX, then upload the file as is).
+# Extra settings go here, matched by title, so they survive every re-import.
+#
+# Buttons (each adds one; leave out what you don't have):
+#   arxiv: https://arxiv.org/abs/...   added automatically when the .bib has it
+#   pdf: https://... or files/paper.pdf
+#   code: https://github.com/you/repo  shows the repo's GitHub stars
+#   stars: false                       hide the star count on this paper
+#   data / slides / video / poster / project: https://...
+#   links: [{ label: Blog post, href: "https://..." }]   any other button
+#
+# Highlight a paper as a large card with a picture, at the top of the list:
+#   highlight: true
+#   image: files/figure.png    upload to content/files/ (16:10 looks best;
+#                              PNG, JPG, WebP or SVG). No image: a plain tile.
+#   summary: One or two sentences about the paper.
+#   tags: [scheduling, uncertainty]
+#
+# Other settings:
+#   selected: true      shown on the first screen in the job-market preset
+#   note: Oral          a small badge (Oral, Spotlight, Best Paper, ...)
+#   venue: ...          fills in or fixes the venue
+#   hide: true          leaves the paper off the site
+papers:
+  - title: Robust Scheduling with Learned Price Forecasts
+    highlight: true
+    selected: true
+    image: files/schedule.svg
+    summary: A scheduler that stays profitable when the price forecast is wrong, by planning against a learned range of prices instead of a single guess.
+    tags: [scheduling, uncertainty, logistics]
+    code: https://github.com/example/robust-scheduling
+    stars: 42   # example number; your real repository shows its live count
+    slides: "https://example.com/slides.pdfs" # files/paper-slides.pdf (upload to content/files/) or a full link
+
+# ── Sections ─────────────────────────────────────────────────────────────────
+# Sections with no content are hidden automatically. Use false to hide one
+# that has content. metrics (paper counts and charts) needs 5+ papers.
+# stars: false hides every GitHub star count.
+show: { news: true, talks: true, teaching: true, metrics: false, stars: true }
+
+# ── Optional site settings ───────────────────────────────────────────────────
+# site:
+#   title: ""        # browser tab title (default: your name)
+#   description: ""  # search/preview text (default: first sentence of bio)
+#   url: ""          # only for a custom domain, e.g. https://your-name.org/
+#   image: ""        # link-preview image, e.g. files/preview.png

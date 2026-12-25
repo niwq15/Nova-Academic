@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Battery schedule against the electricity price">
+  <rect width="1200" height="750" fill="#f5f9fd"/>
+  <rect x="60" y="60" width="1080" height="630" rx="28" fill="#ffffff" stroke="#dce5ee" stroke-width="4"/>
+  <path d="M150 600H1060M150 600V150" stroke="#b8c7d6" stroke-width="5" stroke-linecap="round"/>
+  <rect x="165" y="532" width="22" height="68" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="203" y="566" width="22" height="34" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="241" y="597" width="22" height="3" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="279" y="560" width="22" height="40" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="317" y="527" width="22" height="73" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="355" y="501" width="22" height="99" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="393" y="485" width="22" height="115" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="431" y="480" width="22" height="120" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="469" y="487" width="22" height="113" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="507" y="505" width="22" height="95" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="545" y="532" width="22" height="68" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="583" y="566" width="22" height="34" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="621" y="597" width="22" height="3" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="659" y="560" width="22" height="40" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="697" y="527" width="22" height="73" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="735" y="501" width="22" height="99" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="773" y="485" width="22" height="115" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="811" y="480" width="22" height="120" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="849" y="487" width="22" height="113" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="887" y="505" width="22" height="95" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="925" y="532" width="22" height="68" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="963" y="566" width="22" height="34" rx="5" fill="#5c9ec6" opacity="0.55"/>
+  <rect x="1001" y="597" width="22" height="3" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <rect x="1039" y="560" width="22" height="40" rx="5" fill="#7a8f36" opacity="0.55"/>
+  <polyline points="150,442 188,411 226,377 264,343 302,313 340,289 378,274 416,270 454,276 492,293 530,318 568,349 606,383 644,417 682,447 720,471 758,486 796,490 834,484 872,467 910,442 948,411 986,377 1024,343 1062,313" fill="none" stroke="#245a96" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+
+</svg>

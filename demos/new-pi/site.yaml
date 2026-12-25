@@ -1,0 +1,49 @@
+# Demo: the example researcher as a new assistant professor.
+# The same researcher appears in all three demos, at three stages.
+preset: new-pi
+language: en
+name: Researcher
+role: Assistant Professor of Computer Science, Example University
+email: researcher@example.edu
+location: Example City
+bio: >-
+  I lead the Example Energy Learning Lab. We build learned schedulers and
+  controllers for power grids that stay safe and reliable when forecasts are
+  wrong.
+links: { scholar: "https://scholar.google.com/", github: "https://github.com/", website: "https://example.com/" }
+recruiting: I am recruiting two PhD students for Fall 2027. If you like energy systems and messy real-world data, email me with your CV and one paragraph about a project you are proud of.
+topics:
+  - { title: Forecasting under shift, summary: Forecasts that stay calibrated when markets and weather change. }
+  - { title: Safe learned control, summary: Controllers that explore without putting the grid at risk. }
+  - { title: Open benchmarks, summary: Realistic grids that anyone can test their methods on. }
+group:
+  - { name: Student A, role: PhD student (2025–) }
+  - { name: Student B, role: PhD student (2025–), link: "https://example.com/" }
+funding:
+  - { title: Early Career Grant in Learning for Energy Systems, funder: Example Science Foundation, period: 2026 – 2029, role: PI }
+teaching:
+  - { title: Machine Learning for Energy Systems, role: Instructor, place: Example University, period: Autumn 2026 }
+news:
+  - { date: "2026.09", text: "The lab's first benchmark paper was accepted to the Datasets and Benchmarks Track." }
+  - { date: "2025.09", text: "The lab opens! Welcome to our first two PhD students." }
+awards:
+  - Best Paper Award, Example Conference on Machine Learning 2025
+service: [Area chair for the Example Conference on Machine Learning 2026, Reviewer for Example Transactions on Smart Grid]
+education:
+  - { degree: Postdoc, place: Example Research Institute, period: 2025 – 2026 }
+  - { degree: PhD in Computer Science, place: Example University, period: 2020 – 2025 }
+papers:
+  - title: Coordinating Electric Vehicle Fleets with Few Demonstrations
+    highlight: true
+    note: Best Paper
+    image: files/ev-fleet.svg
+    summary: Learning to schedule the charging of whole electric-vehicle fleets from five expert demonstrations, cutting peak demand by a third.
+    tags: [imitation learning, electric vehicles]
+    code: https://github.com/example/ev-fleet-coordination
+    stars: 210
+    slides: https://example.com/ev-fleet-slides.pdf
+  - title: "GridBench: A Benchmark for Learned Power-System Control"
+    code: https://github.com/example/gridbench
+    stars: 1350
+    project: https://example.com/gridbench
+show: { news: true, talks: true, teaching: true, metrics: true }

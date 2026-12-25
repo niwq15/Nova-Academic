@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Microgrid with a learned controller at the centre">
+  <rect width="1200" height="750" fill="#f5f9fd"/>
+  <rect x="60" y="60" width="1080" height="630" rx="28" fill="#ffffff" stroke="#dce5ee" stroke-width="4"/>
+  <path d="M600 375L330 220" stroke="#b8c7d6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 375L870 220" stroke="#b8c7d6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 375L300 540" stroke="#b8c7d6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 375L900 540" stroke="#b8c7d6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 375L600 170" stroke="#b8c7d6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 375L600 590" stroke="#b8c7d6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M330 220L600 170L870 220M300 540L600 590L900 540" fill="none" stroke="#dce5ee" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="600" cy="375" r="60" fill="#245a96" opacity="0.14"/>
+  <circle cx="600" cy="375" r="46" fill="#245a96"/>
+  <circle cx="330" cy="220" r="46" fill="#5c9ec6" opacity="0.14"/>
+  <circle cx="330" cy="220" r="32" fill="#5c9ec6"/>
+  <circle cx="870" cy="220" r="46" fill="#5c9ec6" opacity="0.14"/>
+  <circle cx="870" cy="220" r="32" fill="#5c9ec6"/>
+  <circle cx="300" cy="540" r="46" fill="#7a8f36" opacity="0.14"/>
+  <circle cx="300" cy="540" r="32" fill="#7a8f36"/>
+  <circle cx="900" cy="540" r="46" fill="#7a8f36" opacity="0.14"/>
+  <circle cx="900" cy="540" r="32" fill="#7a8f36"/>
+  <circle cx="600" cy="170" r="40" fill="#3f8b78" opacity="0.14"/>
+  <circle cx="600" cy="170" r="26" fill="#3f8b78"/>
+  <circle cx="600" cy="590" r="40" fill="#b66f36" opacity="0.14"/>
+  <circle cx="600" cy="590" r="26" fill="#b66f36"/>
+  <path d="M588 345l-18 38h26l-14 34 36-46h-26l14-26z" fill="#ffffff"/>
+
+</svg>
